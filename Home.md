@@ -19,3 +19,8 @@ Implementation of a VQE on a real quantum computer of Quantum Inspired:
  - [Quantum Inspire & Qiskit](quantum-inspire-with-qiskit)
 
 In these examples we are using Qiskit version `1.1.0` and Qiskit Nature version `0.7.2`
+
+### Additional Documentation
+
+- [Poster - Speeding up Chemistry Simulations](https://gitlab.fdmci.hva.nl/quantum-computing/projects/biodac-speeding-up-chemistry-simulations/-/blob/main/docs/Poster_-_Speeding_up_Chemistry_Simulations.pdf)
+- [Orbitals - Speeding up Chemistry Simulations](https://gitlab.fdmci.hva.nl/quantum-computing/projects/biodac-speeding-up-chemistry-simulations/-/blob/main/docs/Orbitals_-_Speeding_up_Chemistry_Simulations.pdf)
