@@ -1,10 +1,10 @@
-# Wiki Sidebar
+### Wiki Sidebar
 
 - [Home](home)
 - [Project Planning](Project-Planning)
 ---
 
-## Qiskit Frameworks
+#### Qiskit Frameworks
  - [Qiskit Nature](qiskit-nature)
    - [Overview](qiskit-nature#overview)
    - [Calculations using VQE](qiskit-nature#state-energy-calculations-using-vqe)
