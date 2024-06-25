@@ -22,5 +22,5 @@ In these examples we are using Qiskit version `1.1.0` and Qiskit Nature version 
 
 ### Additional Documentation
 
-- [Poster - Speeding up Chemistry Simulations](https://gitlab.fdmci.hva.nl/quantum-computing/projects/biodac-speeding-up-chemistry-simulations/-/blob/main/docs/Poster_-_Speeding_up_Chemistry_Simulations.pdf)
-- [Orbitals - Speeding up Chemistry Simulations](https://gitlab.fdmci.hva.nl/quantum-computing/projects/biodac-speeding-up-chemistry-simulations/-/blob/main/docs/Orbitals_-_Speeding_up_Chemistry_Simulations.pdf)
+- [Poster - Speeding up Chemistry Simulations](https://github.com/BenjaminBurghouwt/BioDac-speeding-up-chemistry-simulations/blob/main/docs/Poster_-_Speeding_up_Chemistry_Simulations.pdf)
+- [Orbitals Presentation - Speeding up Chemistry Simulations](https://github.com/BenjaminBurghouwt/BioDac-speeding-up-chemistry-simulations/blob/main/docs/Orbitals_-_Speeding_up_Chemistry_Simulations.pdf)
