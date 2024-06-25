@@ -1,4 +1,4 @@
-## Wiki Sidebar
+# Wiki Sidebar
 
 - [Home](home)
 - [Project Planning](Project-Planning)
