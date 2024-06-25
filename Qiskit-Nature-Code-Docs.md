@@ -6,7 +6,7 @@ The documentation is divided into three main sections:
 - [Ground State VQE Calculations Notebook](#ground-state-vqe-calculations): Step-by-step guide on calculating the ground state energy of H₂ using the VQE algorithm.
 - [Excited State VQE Calculations Notebook](#excited-state-vqe-calculations): Instructions on computing the excited state energies of H₂ using VQE.
 
-> Note: In the entire project we are using `qiskit version 1.0.2` and `qiskit-nature version 0.7.2`
+> Note: In the entire project we are using `qiskit version 1.1.0` and `qiskit-nature version 0.7.2`
 
 ---
 

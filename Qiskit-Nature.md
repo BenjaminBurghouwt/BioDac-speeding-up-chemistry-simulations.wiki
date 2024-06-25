@@ -10,7 +10,7 @@
 
 > For detailed code examples check the qiskit folder in this project, additional documentation can be found [here](qiskit-nature-code-docs).
 
-> Note: In the entire project we are using `qiskit version 1.0.2` and `qiskit-nature version 0.7.2`
+> Note: In the entire project we are using `qiskit version 1.1.0` and `qiskit-nature version 0.7.2`
 
 ## Overview
 **Qiskit Nature** is an open-source framework which supports solving quantum mechanical natural science problems using quantum computing algorithms. This includes finding ground and excited states of electronic and vibrational structure problems, measuring the dipole moments of molecular systems, solving the Ising and Fermi-Hubbard models on lattices, and much more.
@@ -57,6 +57,8 @@ This test script runs the Variational Quantum Eigensolver (VQE) algorithm multip
 
 ### Summary
 
+> Note: The Jordan-Wigner mapper is used here. For more information on mappers and their impact go to [Qiskit Nature Mappers](Qiskit-Nature-Mapper-Optimization).
+
 - **Total Runs:** 50
 - **Average Computation Time per Run:** 5.057327847480774 seconds
 
@@ -96,5 +98,7 @@ This test script runs the Variational Quantum Eigensolver (VQE) algorithm multip
 ### Conclusion
 
 The VQE algorithm implemented in the script shows excellent accuracy and efficient performance. The minor deviations from exact results confirm the reliability of Qiskit Nature for quantum chemistry simulations. The resource usage is within acceptable limits, making it suitable for practical applications on standard computational hardware. The findings support the effectiveness of VQE for accurate molecular energy calculations.
+
+> The below results are ran under optimized circumstances (enough power, few background processes, etc.)
 
 ![Screenshot_2024-05-14_at_14.48.16](uploads/5a3d68ce73ffd69cea83e2439c83d4aa/Screenshot_2024-05-14_at_14.48.16.png)

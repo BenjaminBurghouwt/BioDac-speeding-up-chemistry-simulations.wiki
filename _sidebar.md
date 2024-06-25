@@ -13,3 +13,7 @@
    - [Qiskit Nature Evaluation](Qiskit-Nature-Code-Docs#qiskit-nature-evaluation-script)
    - [Ground State VQE](Qiskit-Nature-Code-Docs#ground-state-vqe-calculations)
    - [Excited State VQE](Qiskit-Nature-Code-Docs#excited-state-vqe-calculations)
+ - [Qiskit Nature Mappers](Qiskit-Nature-Mapper-Optimization) 
+ - [Quantum Inspire & Qiskit](quantum-inspire-with-qiskit)
+
+#### Julia Frameworks
