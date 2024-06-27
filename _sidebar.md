@@ -1,10 +1,10 @@
-### Wiki Sidebar
+# Wiki Sidebar
 
 - [Home](home)
 - [Project Planning](Project-Planning)
 ---
 
-#### Qiskit Frameworks
+## Qiskit Frameworks
  - [Qiskit Nature](qiskit-nature)
    - [Overview](qiskit-nature#overview)
    - [Calculations using VQE](qiskit-nature#state-energy-calculations-using-vqe)
@@ -16,7 +16,7 @@
  - [Qiskit Nature Mappers](Qiskit-Nature-Mapper-Optimization) 
  - [Quantum Inspire & Qiskit](quantum-inspire-with-qiskit)
 
-#### Julia Frameworks
+## Julia Frameworks
  - [Julia](julia)
    - [Overview](julia#overview)
    - [Calculations using VQE](julia#state-energy-calculations-using-vqe)
